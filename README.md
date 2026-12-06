@@ -49,3 +49,5 @@ This app does not link these projects. The Sony handshake and the USB host recor
 The packet layouts and command numbers in References come from other projects. This repository does not include their source. [libgphoto2](https://github.com/gphoto/libgphoto2) and [`sony-guid-setter.c`](https://github.com/falk0069/sony-pm-alt/blob/master/sony-guid-setter.c) are LGPL-2.1. [Sony-PMCA-RE](https://github.com/ma1co/Sony-PMCA-RE) is MIT.
 
 Sony and α are trademarks of Sony Group Corporation. This project is not affiliated with or endorsed by Sony.
+
+The app icon is the Camera icon from [IconMCP](https://iconmcp.com/library?q=camera&icon=camera). Copyright (c) 2026 UI8. MIT.
